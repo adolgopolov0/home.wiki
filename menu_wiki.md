@@ -1,6 +1,6 @@
 * [Главная](home)
 * [общее описанние](telegram_channel_exchange)
-* [кабинет владельца](cabinet_own_channel)
+* [кабинет владельца](cabinet_owner_channel)
 1. [старинца рефералы](refferals)
 2. [мои каналы](my_channels)
 3. [старинца добавления или редактирования канала](edit_channel)
