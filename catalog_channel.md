@@ -1,4 +1,4 @@
-![](https://github.com/adolgopolov0/home/blob/main/teleg_channel.png)
+![](https://github.com/adolgopolov0/home/blob/main/teleg_catalog.png)
 
 список каналов 
 
