@@ -22,16 +22,21 @@
 таблица adv_project -- хранение проекта
 * id int
 * adv_customer_id int
-* teleg_channel_id int
 * format int формат размещения
 * status int статус (черновик, новый, на рассмотрении, отклонен владельцем, принят, удален)
-* date_start datetime
-* date_finish datetime
+* date_publish datetime дата публикации
+* time_publish text время публикации
 
 таблица adv_rel_project_post -- привязка поста к проекту + кастомные поля поста для проекта
 * post_id
 * project_id
+* teleg_channel_id int привязка к каналу
 * status int активный архивный(удаление через статус)
 `кастомизированные поля`
+
+* возможно нужно хранение всех полей поста для кастомизации
+
+* date_publish datetime дата публикации
+* time_publish text время публикации
 * format int формат размещения
 * link text -- ссылка перехода
