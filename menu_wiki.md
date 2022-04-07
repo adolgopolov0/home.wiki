@@ -26,4 +26,4 @@
 `права и роли`
 * [админ](role_admin)
 * [владелец канала](role_teleg_owner)
-* [владелец канала](role_adv_customer)
+* [заказчик рекламы](role_adv_customer)
