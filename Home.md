@@ -1,1 +1,1 @@
-Welcome to the home wiki!
+[список страниц для биржи рекламы в телеге](menu_wiki)
